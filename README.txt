@@ -1,0 +1,1 @@
+Huma & Fahad wedding invitation. Open index.html. Added The Couple and A Little Story. Put groom.jpg, bride.png and story_pic.png in assets/images. Parent names were omitted because the provided parent names belonged to Zeeshan and Maryam.

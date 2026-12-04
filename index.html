@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#390818">
+  <meta name="description" content="A royal wedding invitation for Huma and Fahad, lovingly gifted by her brother.">
+  <title>Wedding Invitation Barat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"
+    style="position:absolute;overflow:hidden">
+    <defs>
+      <clipPath id="smoothHeartClip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M .5 .94 C .43 .88 .08 .64 .045 .40 C -.005 .17 .13 .04 .29 .05 C .40 .05 .47 .12 .5 .20 C .53 .12 .60 .05 .71 .05 C .87 .04 1.005 .17 .955 .40 C .92 .64 .57 .88 .5 .94 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+  <div id="petals" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <section class="welcome" id="welcome" aria-label="Open wedding invitation">
+    <div class="welcome-stars" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</div>
+    <p class="eyebrow">A celebration of love</p>
+    <h1 class="welcome-title">A Royal Invitation</h1>
+    <p class="welcome-sub">A little surprise, made with love for my sister</p>
+    <div class="envelope-stage">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter"><span class="tiny">THE WEDDING OF</span><strong>H <i>&</i> F</strong><span
+            class="tiny">DECEMBER 2026</span></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div><button id="seal" class="seal" aria-label="Open invitation">H <span>♥</span>
+          F</button>
+      </div>
+    </div><button class="open-caption" id="openIntro">✦ &nbsp; Tap the golden seal to open &nbsp; ✦</button>
+    <p class="welcome-footer">Crafted with love, especially for you</p>
+  </section>
+  <main id="main" class="main" inert>
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="corner top-left">❧</div>
+      <div class="corner top-right">❧</div>
+      <div class="corner bottom-left">❧</div>
+      <div class="corner bottom-right">❧</div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Together with their families</p>
+        <div class="floral reveal" aria-hidden="true">❦ <span>✧</span> ❦</div>
+        <p class="hero-intro reveal">The Wedding Celebration of</p>
+        <h2 class="hero-names reveal">Huma <em>&</em> Fahad</h2>
+        <p class="hero-line reveal">Two souls, one beautiful forever</p>
+        <div class="ornamental-rule reveal"><span>✦</span></div>
+        <p class="hero-date reveal">19 December · 2026</p><a class="gold-button reveal" href="#surprise">Discover
+          Our Invitation <span>↗</span></a>
+      </div>
+      <div class="scroll-cue">SCROLL TO CELEBRATE <span>↓</span></div>
+    </header>
+    <section class="section scratch-section" id="surprise">
+      <p class="eyebrow reveal">A golden surprise</p>
+      <h2 class="section-heading reveal">You Are Invited</h2>
+      <p class="scratch-instructions reveal">With the blessing of our beloved families, we invite you to join us as we
+        begin a beautiful new chapter of our lives together.</p>
+      <div class="scratch-shell reveal">
+        <div class="scratch-heart" id="scratchHeart">
+          <div class="scratch-message"><span class="scratch-kicker">SAVE THE
+              DATE</span><strong>19</strong><small>DECEMBER 2026</small></div><canvas id="scratchCanvas"
+            aria-label="Scratch away the golden covering to reveal a blessing"></canvas>
+        </div>
+        <p id="scratchStatus" class="scratch-status" aria-live="polite">✦ Scratch the heart to reveal your surprise ✦
+        </p><button type="button" id="scratchReveal" class="scratch-reveal">Reveal my surprise</button>
+      </div>
+    </section>
+
+
+    <section class="section couple-section" id="couple" aria-labelledby="couple-heading">
+      <div class="container">
+        <p class="eyebrow reveal">The Couple</p>
+        <h2 class="section-heading reveal" id="couple-heading">Two Hearts, One Journey</h2>
+        <div class="mini-ornament reveal" aria-hidden="true">✦</div>
+        <div class="couple-grid">
+          <article class="person-card reveal">
+            <div class="person-image">
+              <img src="assets/images/groom_f.jpg" alt="Fahad, the groom" loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+              <span class="image-fallback" aria-hidden="true">F</span>
+            </div>
+            <p class="person-role">The Groom</p>
+            <h3>Fahad</h3>
+            <p class="eyebrow reveal">Son of Mr. & Mrs. Shahid </p>
+          </article>
+          <div class="heart-divider reveal" aria-hidden="true">♥</div>
+          <article class="person-card reveal">
+            <div class="person-image">
+              <img src="assets/images/bride_h.png" alt="Huma, the bride" loading="lazy"
+                onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+              <span class="image-fallback" aria-hidden="true">H</span>
+            </div>
+            <p class="person-role">The Bride</p>
+            <h3>Huma</h3>
+            <p class="eyebrow reveal">Daughter of Mr. & Mrs. Zulfiqar Ali </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+      <section class="section story-section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <p class="eyebrow reveal">Our Journey</p>
+        <h2 class="section-heading reveal" id="story-heading">A Little Story</h2>
+        <div class="mini-ornament reveal" aria-hidden="true">✦</div>
+        <div class="story-content">
+          <div class="story-image reveal">
+            <img src="assets/images/story.jpg" alt="A moment from Huma and Fahad's story" loading="lazy"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            <span class="story-image-fallback" aria-hidden="true">❦</span>
+          </div>
+          <div class="story-text reveal">
+            <span class="story-year">2026</span>
+            <h3>And So Our Story Begins</h3>
+            <p>Every love story is beautiful, but ours is our favorite. We are grateful for the love, prayers and
+              blessings of our families and friends as we begin this wonderful journey together.</p>
+            <p>We cannot wait to celebrate this special moment with the people who mean the most to us.</p>
+            <div class="story-signature">Huma ♥ Fahad</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ceremony" id="celebrations">
+      <p class="eyebrow reveal">You're warmly invited</p>
+      <h2 class="section-heading reveal">The Celebrations</h2>
+      <div class="mini-ornament reveal">✦</div>
+
+        <article class="event-card reveal">
+          <div class="event-inner"><span class="event-index">01 / THE BEGINNING</span>
+            <div class="event-symbol">❀</div>
+            <h3>Baraat</h3>
+            <p class="event-caption">A night of beautiful beginnings</p>
+            <div class="event-divider">✧</div>
+            <p class="event-day">Saturday · 19 December 2026</p>
+            <p class="event-time">8:00 PM onwards</p>
+            <h4>Zam Zam Macca Banquet</h4>
+            <p class="event-address">Near Byco Gas Station, Coast Guard Road, Korangi No. 2½, Karachi</p><a
+              target="_blank" rel="noopener noreferrer"
+              href="https://www.google.com/maps/place/Zam+Zam+Macca+Banquet/@24.8095951,67.1486702,17z/data=!3m1!4b1!4m6!3m5!1s0x3eb33b73b23b325f:0x3c7435e9b324c3d2!8m2!3d24.8095903!4d67.1512451!16s%2Fg%2F11ljn93_1v">View
+              Directions ↗</a>
+          </div>
+        </article>
+
+    </section>
+
+  
+
+    <section class="section countdown-section">
+      <p class="eyebrow reveal">Counting every beautiful moment</p>
+      <h2 class="section-heading reveal">Until Forever Begins</h2>
+      <div class="countdown reveal" aria-label="Countdown to the wedding">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+    <section class="section finale">
+      <div class="finale-frame reveal">
+        <div class="finale-flower">❦</div>
+        <p class="eyebrow">Our greatest blessing</p>
+        <h2>Your Presence,<br>Our Happiness</h2>
+        <p>We would be honored to celebrate this special moment with you. Your prayers and blessings will make it even
+          more memorable.</p>
+        <p class="finale-names">Huma <span>♥</span> Fahad</p>
+        <p class="finale-footer">A special gift from a loving brother</p>
+      </div>
+    </section>
+    <footer>MADE WITH ♥ FOR HUMA & FAHAD <span>✦</span> DECEMBER 2026</footer>
+  </main>
+  <button class="sound-toggle" id="soundToggle" aria-label="Toggle celebration sound"
+    title="Toggle celebration sound">♫</button>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
